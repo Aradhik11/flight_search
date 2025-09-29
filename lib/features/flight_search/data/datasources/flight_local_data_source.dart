@@ -1,6 +1,6 @@
 import 'dart:convert';
+import 'package:flight_search/core/error/exceptions.dart';
 import 'package:shared_preferences/shared_preferences.dart';
-import '../../../core/error/exceptions.dart';
 import '../models/flight_model.dart';
 
 abstract class FlightLocalDataSource {

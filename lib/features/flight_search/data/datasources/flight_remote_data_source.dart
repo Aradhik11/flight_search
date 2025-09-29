@@ -1,7 +1,7 @@
 import 'dart:convert';
+import 'package:flight_search/core/constants/api_constants.dart';
+import 'package:flight_search/core/error/exceptions.dart';
 import 'package:http/http.dart' as http;
-import '../../../core/constants/api_constants.dart';
-import '../../../core/error/exceptions.dart';
 import '../models/flight_model.dart';
 
 abstract class FlightRemoteDataSource {

@@ -1,6 +1,6 @@
+import 'package:flight_search/core/util/date_formatter.dart';
 import 'package:flutter/material.dart';
 import '../../domain/entities/flight.dart';
-import '../../../core/utils/date_formatter.dart';
 
 class FlightCard extends StatelessWidget {
   final Flight flight;

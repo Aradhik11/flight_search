@@ -1,5 +1,5 @@
 import 'package:dartz/dartz.dart';
-import '../../core/error/failures.dart';
+import 'package:flight_search/core/error/failures.dart';
 import '../entities/flight.dart';
 
 abstract class FlightRepository {

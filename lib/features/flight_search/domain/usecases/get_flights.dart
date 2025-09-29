@@ -1,6 +1,6 @@
 import 'package:dartz/dartz.dart';
-import '../../../core/error/failures.dart';
-import '../../../core/usecases/usecase.dart';
+import 'package:flight_search/core/error/failures.dart';
+import 'package:flight_search/core/usecases/usecases.dart';
 import '../entities/flight.dart';
 import '../repositories/flight_repository.dart';
 

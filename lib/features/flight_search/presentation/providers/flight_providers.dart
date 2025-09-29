@@ -1,8 +1,8 @@
+import 'package:flight_search/injection_container.dart' as di;
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import '../../domain/entities/flight.dart';
 import '../../domain/usecases/get_flights.dart';
 import '../../domain/usecases/toggle_favorite_flight.dart';
-import '../../injection_container.dart' as di;
 
 // Search form state
 class SearchFormState {

@@ -1,3 +1,4 @@
+import 'package:flight_search/features/flight_search/presentation/pages/flight_details_page.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import '../providers/flight_providers.dart';
